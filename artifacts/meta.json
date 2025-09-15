@@ -1,0 +1,30 @@
+{
+  "feat_cols": [
+    "home_gf_avg",
+    "home_ga_avg",
+    "home_pts_avg",
+    "home_form_sum",
+    "home_days_since_last",
+    "home_rating",
+    "away_gf_avg",
+    "away_ga_avg",
+    "away_pts_avg",
+    "away_form_sum",
+    "away_days_since_last",
+    "away_rating"
+  ],
+  "cfg": {
+    "rolling_window_matches": 5,
+    "form_window_matches": 5,
+    "team_emb_dim": 16,
+    "numeric_hidden": 64,
+    "combined_hidden": 64,
+    "dropout": 0.1,
+    "batch_size": 256,
+    "lr": 0.001,
+    "weight_decay": 1e-05,
+    "epochs": 30,
+    "max_scoreline": 6,
+    "device": "cpu"
+  }
+}
